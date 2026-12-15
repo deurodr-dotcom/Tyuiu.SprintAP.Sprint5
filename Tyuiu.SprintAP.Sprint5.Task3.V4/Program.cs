@@ -9,13 +9,13 @@ namespace Tyuiu.SprintAP.Sprint5.Task3.V4
             DataService ds = new DataService();
             int x = 3;
 
-            Console.Title = "Спринт #5 | Выполнил: Alceu. P. R | ИИПБ-23-1";
+            Console.Title = "Спринт #5 | Выполнил: Alceu. P. R | ИБКСб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Работа с файлами                                                  *");
             Console.WriteLine("* Задание #3                                                              *");
             Console.WriteLine("* Вариант #4                                                              *");
-            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
+            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИБКСб-26-1                             *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дано выражение y = ln((x + 1) / (x + 2)).                               *");

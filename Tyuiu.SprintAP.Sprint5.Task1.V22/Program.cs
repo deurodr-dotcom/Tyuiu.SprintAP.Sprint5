@@ -10,13 +10,13 @@ namespace Tyuiu.SprintAP.Sprint5.Task1.V22
             int startValue = -5;
             int stopValue = 5;
 
-            Console.Title = "Спринт #5 | Выполнил: Alceu. P. R | ИИПБ-23-1";
+            Console.Title = "Спринт #5 | Выполнил: Alceu. P. R | ИБКСб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Работа с файлами                                                  *");
             Console.WriteLine("* Задание #1                                                              *");
             Console.WriteLine("* Вариант #22                                                             *");
-            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
+            Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИБКСб-26-1                             *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дана функция F(x) = sin(x) + (cos(x) + 1) / (2 - x) + 2x.               *");
