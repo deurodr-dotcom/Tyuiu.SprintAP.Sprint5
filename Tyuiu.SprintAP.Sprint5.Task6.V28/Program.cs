@@ -1,3 +1,11 @@
+﻿/////////////////////////////////////////////////////////////////////////////
+// Спринт #5 | Задание #6 | Вариант #28
+// Тема: Обработка текстовых файлов
+// Выполнил: Alceu Paulo Rodrigues | ИИПБ-23-1
+// Тюменский индустриальный университет (ТИУ)
+// Высшая школа цифровых технологий
+/////////////////////////////////////////////////////////////////////////////
+
 using Tyuiu.SprintAP.Sprint5.Task6.V28.Lib;
 
 namespace Tyuiu.SprintAP.Sprint5.Task6.V28
@@ -15,6 +23,8 @@ namespace Tyuiu.SprintAP.Sprint5.Task6.V28
             Console.WriteLine("* Задание #6                                                              *");
             Console.WriteLine("* Вариант #28                                                             *");
             Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
+            Console.WriteLine("* Тюменский индустриальный университет (ТИУ)                              *");
+            Console.WriteLine("* Высшая школа цифровых технологий                                        *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дан файл InPutDataFileTask6V28.txt, в котором есть набор символьных     *");
